@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "wordpress-backend-test"
+version = "0.1.0"
+description = ""
+authors = ["Evgenius87 <plotnikov.evgenij@ukr.net>"]
+readme = "README.md"
+packages = [{include = "wordpress_backend_test"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = {extras = ["all"], version = "^0.116.2"}
+uvicorn = {extras = ["all"], version = "^0.35.0"}
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
